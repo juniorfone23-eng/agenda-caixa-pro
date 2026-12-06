@@ -1,0 +1,35 @@
+{
+  "name": "Agenda & Caixa Pro — Gestão de Estúdio",
+  "short_name": "Agenda & Caixa",
+  "description": "Gestão de agenda, clientes, serviços e controle de caixa para profissionais de estética.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FDF9F9",
+  "theme_color": "#B85D75",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+  "screenshots": [
+    {
+      "src": "./screenshot-agenda.jpg",
+      "sizes": "540x720",
+      "type": "image/jpeg",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "./screenshot-caixa.jpg",
+      "sizes": "540x720",
+      "type": "image/jpeg",
+      "form_factor": "narrow"
+    }
+  ]
+}
